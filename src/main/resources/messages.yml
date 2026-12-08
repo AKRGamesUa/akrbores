@@ -1,0 +1,435 @@
+#    _    _          ____
+#   / \  | | ___ __ | __ )  ___  _ __ ___  ___
+#  / _ \ | |/ / '__||  _ \ / _ \| '__/ _ \/ __|
+# / ___ \|   <| |   | |_) | (_) | | |  __/\__ \
+#/_/   \_\_|\_\_|   |____/ \___/|_|  \___||___/
+#
+#       AkrBores - simple minecraft bores plugin
+#              © Akr Plugins 2025 - 2026
+#                Messages configuration
+#
+locale: en #Supported languages: ua, en, pl
+messages:
+  ua:
+    no-permission: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cУ вас
+      немає дозволу для виконання цієї команди!
+    command-player-only: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cЦю
+      команду може виконати лише гравець!
+    command-usage: "&cВикористовуйте: /abores <give/cancel/set/reload/list/update> [bore_id|all|version]"
+    give-usage: "&cВикористовуйте: /abores give <bore_id> <PlayerName> <Count>"
+    give-bore-not-found: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cБур з ID %bore_id% не знайдено в конфігурації!
+    give-failed-create-head: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cНе вдалося створити голову бура!
+    give-inventory-full: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cВаш інвентар повний, предмет бура скинутий на землю!
+    give-success: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fБур
+      %bore_id% успішно виданий!
+    give-success-received: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &fВи отримали бур %bore_id%!
+    cancel-usage: "&cВикористовуйте: /abores cancel <bore_id|all>"
+    cancel-bore-not-found: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cБур з унікальним ID %unique_id% не знайдено!
+    cancel-not-owner: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cВи не
+      є власником цього бура!
+    cancel-success: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fБур з
+      ID %unique_id% успішно скасовано!
+    cancel-all-success: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &fУспішно скасовано %count% бур(ів)!
+    cancel-all-none: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cНа
+      сервері немає активних бурів для скасування!
+    reload-usage: "&cВикористовуйте: /abores reload"
+    reload-success: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &fКонфігурацію плагіна успішно перезавантажено!
+    reload-error: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cПомилка
+      при перезавантаженні конфігурації: %error%"
+    set-usage: "&cВикористовуйте: /abores set <bore_id>"
+    set-bore-not-found: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cБур
+      з ID %bore_id% не знайдено в конфігурації!
+    set-failed-create-head: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cНе вдалося створити голову бура!
+    set-success: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fБур
+      %bore_id% встановлено на локації!
+    list-usage: "&cВикористовуйте: /abores list"
+    list-header: "&fАктивні бури:"
+    list-entry: "&e- ID: %unique_id%, Тип: %bore_id%, Власник: %owner%, Світ:
+      %world%, Локація: %x%, %y%, %z%"
+    list-none: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cНа сервері
+      немає активних бурів!
+    list-footer: "&fЗагальна кількість бурів: %count%"
+    invalid-subcommand: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cНевідома підкоманда: %subcommand%!"
+    not-bore-owner: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cВи не є
+      власником цього бура!
+    gui-error: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cПомилка при
+      відкритті меню бура!
+    no-slot-for-cancel: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cНемає вільного слота в інвентарі для скасування!
+    cancel-digging-success: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &fБур успішно скасовано!
+    config-unavailable: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cКонфігурація недоступна!
+    cannot-place-item: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cЦей
+      предмет не можна розмістити як блок!
+    cannot-break-bore: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cВи
+      не можете зламати бур!
+    cannot-break-markup: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cВи
+      не можете зламати розмітку бура!
+    cannot-break-barrel: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cВи
+      не можете зламати сховище бура!
+    cannot-wear-bore-head: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cВи не можете надіти голову бура!
+    bore-started: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fБур
+      %unique_id% успішно запущено!
+    bore-already-running: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cБур уже працює!
+    bore-already-exists: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cБур уже існує на цій локації!
+    bore-no-space: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cНе
+      знайдено вільного місця для бура! Розкопайте територію власноруч щоб
+      розмістити бур.
+    bore-in-air: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cБур в
+      повітрі розмістити неможливо!
+    bore-overlap: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cНе можна
+      розмістити бур: область перетинається з іншим буром або знаходиться в його
+      межах!"
+    bore-placed: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fБур
+      %bore_id% розміщено! Унікальний ID: %unique_id%"
+    bore-finished: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fБур
+      завершив копання!
+    barrel-full: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cСховище
+      бура заповнено, заберіть предмети!
+    barrel-empty: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fСховище
+      бура порожнє, бур завершено і повернуто як предмет!
+    barrel-error: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cПомилка:
+      сховище бура недоступне!"
+    bore-reached-y0: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &eБур
+      досягнув висоти 0, чекає звільнення сховища!
+    bore-error: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cВиникла
+      помилка з буром. Будь-ласка зв`яжіться з адміністратором.
+    bore-completed-returned: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &fВаш бур завершив роботу та був повернений вам!
+    bore-in-protected-region: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cВи не можете розмістити бур у чужому регіоні!
+    help-header: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &f— Допомога"
+    help-command-line: "&7→ &e/abores %command% &f— %description%"
+    help-give: "видає гравцеві бур"
+    help-cancel: "скасовує бур (свій або чужий з правами)"
+    help-set: "встановлює бур на вашій локації"
+    help-reload: "перезавантажує конфігурацію плагіна"
+    help-list: "показує список активних бурів"
+    help-update: "завантажує версію плагіна для встановлення після рестарту"
+    help-help: "показує цю довідку"
+    help-no-permission: "&cУ вас немає права переглядати довідку"
+    update-available: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fНова версія &a%new_version% &fвже наявна! Ваша версія: &c%current_version%&f. Завантажити: &bhttps://www.spigotmc.org/resources/%resource_id%/"
+    update-up-to-date: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fПлагін оновлено до акутальної версії! (&a%current_version%&f)"
+    update-check-failed: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fНе вийшло перевірити оновлення, помилка: %error%"
+    update-disabled: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fОновлення плагіну вимкнено."
+    update-notify-join: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fНова версія &a%new_version% &fнаявна! &bhttps://www.spigotmc.org/resources/%resource_id%/"
+    update-usage: "&cВикористовуйте: /abores update [version]"
+    update-versions-loading: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fЗавантажую список версій, спробуйте ще раз за мить."
+    update-versions-list: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fДоступні версії: &a%versions%"
+    update-version-not-found: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &cТакої версії немає у списку доступних."
+    update-download-started: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fЗавантажую версію &a%version%&f..."
+    update-download-success: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &aВерсію %version% підготовлено. Перезапустіть сервер, щоб застосувати оновлення."
+    update-download-failed: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &cНе вдалося завантажити або перевірити версію %version%. Старий файл не змінено."
+    update-in-progress: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &cЗавантаження оновлення вже виконується."
+  en:
+    no-permission: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cYou do
+      not have permission to execute this command!
+    command-player-only: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cThis command can only be executed by a player!
+    command-usage: "&cUsage: /abores <give/cancel/set/reload/list/update> [bore_id|all|version]"
+    give-usage: "&cUsage: /abores give <bore_id> <PlayerName> <Count>"
+    give-bore-not-found: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cBore with ID %bore_id% not found in configuration!
+    give-failed-create-head: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cFailed to create bore head!
+    give-inventory-full: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cYour inventory is full, the bore item has been dropped on the ground!
+    give-success: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fBore
+      %bore_id% successfully given!
+    give-success-received: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &fYou received bore %bore_id%!
+    cancel-usage: "&cUsage: /abores cancel <bore_id|all>"
+    cancel-bore-not-found: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cBore with unique ID %unique_id% not found!
+    cancel-not-owner: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cYou
+      are not the owner of this bore!
+    cancel-success: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fBore
+      with ID %unique_id% successfully canceled!
+    cancel-all-success: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &fSuccessfully canceled %count% bore(s)!
+    cancel-all-none: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cNo
+      active bores to cancel on the server!
+    reload-usage: "&cUsage: /abores reload"
+    reload-success: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fPlugin
+      configuration successfully reloaded!
+    reload-error: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cError
+      reloading configuration: %error%"
+    set-usage: "&cUsage: /abores set <bore_id>"
+    set-bore-not-found: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cBore with ID %bore_id% not found in configuration!
+    set-failed-create-head: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cFailed to create bore head!
+    set-success: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fBore
+      %bore_id% set at the location!
+    list-usage: "&cUsage: /abores list"
+    list-header: "&fActive bores:"
+    list-entry: "&e- ID: %unique_id%, Type: %bore_id%, Owner: %owner%, World:
+      %world%, Location: %x%, %y%, %z%"
+    list-none: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cNo active
+      bores on the server!
+    list-footer: "&fTotal number of bores: %count%"
+    invalid-subcommand: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cUnknown subcommand: %subcommand%!"
+    not-bore-owner: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cYou are
+      not the owner of this bore!
+    gui-error: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cError
+      opening bore menu!
+    no-slot-for-cancel: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cNo
+      free slot in inventory to cancel!
+    cancel-digging-success: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &fBore successfully canceled!
+    config-unavailable: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cConfiguration unavailable!
+    cannot-place-item: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cThis
+      item cannot be placed as a block!
+    cannot-break-bore: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cYou
+      cannot break the bore!
+    cannot-break-markup: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cYou cannot break the bore markup!
+    cannot-break-barrel: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cYou cannot break the bore barrel!
+    cannot-wear-bore-head: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cYou cannot wear the bore head!
+    bore-started: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fBore
+      %unique_id% successfully started!
+    bore-already-running: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cBore is already running!
+    bore-already-exists: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cA
+      bore already exists at this location!
+    bore-no-space: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cNo free
+      space found for the bore! Clear the area manually to place the bore.
+    bore-in-air: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cCannot
+      place the bore in the air!
+    bore-overlap: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cCannot
+      place the bore: the area overlaps with another bore or is within its
+      bounds!"
+    bore-placed: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fBore
+      %bore_id% placed! Unique ID: %unique_id%"
+    bore-finished: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fBore has
+      finished digging!
+    barrel-full: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cBore
+      storage is full, please collect the items!
+    barrel-empty: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fBore
+      storage is empty, bore completed and returned as an item!
+    barrel-error: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cError:
+      bore storage is unavailable!"
+    bore-reached-y0: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &eBore
+      reached height 0, waiting for storage to be cleared!
+    bore-error: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cAn error
+      occurred with the bore. Please contact the administrator.
+    bore-completed-returned: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &fYour bore has completed its work and was returned to you!
+    bore-in-protected-region: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cYou cannot place a bore in someone else's region!
+    help-header: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &f— Help"
+    help-command-line: "&7→ &e/abores %command% &f— %description%"
+    help-give: "gives the player a borer's head"
+    help-cancel: "cancels a borer (yours or someone else's with rights)"
+    help-set: "installs a borer on your location"
+    help-reload: "reloads the plugin configuration"
+    help-list: "shows a list of active borers"
+    help-update: "downloads a plugin version to install after restart"
+    help-help: "shows this help"
+    help-no-permission: "&cYou do not have permission to view help"
+    update-available: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fNew version &a%new_version% &fis available! Current: &c%current_version%&f. Download: &bhttps://www.spigotmc.org/resources/%resource_id%/"
+    update-up-to-date: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fPlugin is up to date! (&a%current_version%&f)"
+    update-check-failed: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fFailed to check for updates: %error%"
+    update-disabled: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fUpdate checker is disabled."
+    update-notify-join: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fNew version &a%new_version% &fis available! &bhttps://www.spigotmc.org/resources/%resource_id%/"
+    update-usage: "&cUsage: /abores update [version]"
+    update-versions-loading: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fLoading available versions; try again shortly."
+    update-versions-list: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fAvailable versions: &a%versions%"
+    update-version-not-found: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &cThat version is not available."
+    update-download-started: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fDownloading version &a%version%&f..."
+    update-download-success: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &aVersion %version% is staged. Restart the server to apply the update."
+    update-download-failed: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &cCould not download or validate version %version%. The current file was not changed."
+    update-in-progress: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &cAn update download is already in progress."
+  pl:
+    no-permission: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cNie masz
+      uprawnień do wykonania tej komendy!
+    command-player-only: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cTa
+      komenda może być wykonana tylko przez gracza!
+    command-usage: "&cUżycie: /abores <give/cancel/set/reload/list/update> [bore_id|all|version]"
+    give-usage: "&cUżycie: /abores give <bore_id> <PlayerName> <Count>"
+    give-bore-not-found: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cWiertło o ID %bore_id% nie znaleziono w konfiguracji!
+    give-failed-create-head: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cNie udało się stworzyć głowy wiertła!
+    give-inventory-full: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cTwój ekwipunek jest pełny, przedmiot wiertła został upuszczony na
+      ziemię!
+    give-success: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fWiertło
+      %bore_id% pomyślnie wydane!
+    give-success-received: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &fOtrzymałeś wiertło %bore_id%!
+    cancel-usage: "&cUżycie: /abores cancel <bore_id|all>"
+    cancel-bore-not-found: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cWiertło o unikalnym ID %unique_id% nie znaleziono!
+    cancel-not-owner: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cNie
+      jesteś właścicielem tego wiertła!
+    cancel-success: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fWiertło
+      o ID %unique_id% pomyślnie anulowane!
+    cancel-all-success: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &fPomyślnie anulowano %count% wiertło(wierciał)!
+    cancel-all-none: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cNa
+      serwerze nie ma aktywnych wiertł do anulowania!
+    reload-usage: "&cUżycie: /abores reload"
+    reload-success: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &fKonfiguracja wtyczki pomyślnie przeładowana!
+    reload-error: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cBłąd
+      podczas przeładowywania konfiguracji: %error%"
+    set-usage: "&cUżycie: /abores set <bore_id>"
+    set-bore-not-found: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cWiertło o ID %bore_id% nie znaleziono w konfiguracji!
+    set-failed-create-head: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cNie udało się stworzyć głowy wiertła!
+    set-success: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fWiertło
+      %bore_id% ustawione w tej lokalizacji!
+    list-usage: "&cUżycie: /abores list"
+    list-header: "&fAktywne wiertła:"
+    list-entry: "&e- ID: %unique_id%, Typ: %bore_id%, Właściciel: %owner%, Świat:
+      %world%, Lokalizacja: %x%, %y%, %z%"
+    list-none: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cNa serwerze
+      nie ma aktywnych wiertł!
+    list-footer: "&fCałkowita liczba wiertł: %count%"
+    invalid-subcommand: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cNieznana podkomenda: %subcommand%!"
+    not-bore-owner: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cNie
+      jesteś właścicielem tego wiertła!
+    gui-error: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cBłąd
+      otwierania menu wiertła!
+    no-slot-for-cancel: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cBrak wolnego miejsca w ekwipunku do anulowania!
+    cancel-digging-success: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &fWiertło pomyślnie anulowane!
+    config-unavailable: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cKonfiguracja niedostępna!
+    cannot-place-item: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cTego
+      przedmiotu nie można umieścić jako bloku!
+    cannot-break-bore: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cNie
+      możesz zniszczyć wiertła!
+    cannot-break-markup: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cNie możesz zniszczyć oznaczenia wiertła!
+    cannot-break-barrel: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cNie możesz zniszczyć magazynu wiertła!
+    cannot-wear-bore-head: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cNie możesz założyć głowy wiertła!
+    bore-started: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fWiertło
+      %unique_id% pomyślnie uruchomione!
+    bore-already-running: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cWiertło już działa!
+    bore-already-exists: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cWiertło już istnieje w tej lokalizacji!
+    bore-no-space: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cNie
+      znaleziono wolnego miejsca dla wiertła! Wyczyść obszar ręcznie, aby
+      umieścić wiertło.
+    bore-in-air: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cNie można
+      umieścić wiertła w powietrzu!
+    bore-overlap: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cNie
+      można umieścić wiertła: obszar pokrywa się z innym wiertłem lub znajduje
+      się w jego granicach!"
+    bore-placed: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fWiertło
+      %bore_id% umieszczone! Unikalne ID: %unique_id%"
+    bore-finished: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fWiertło
+      zakończyło kopanie!
+    barrel-full: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cMagazyn
+      wiertła jest pełny, proszę zebrać przedmioty!
+    barrel-empty: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &fMagazyn
+      wiertła jest pusty, wiertło zakończone i zwrócone jako przedmiot!
+    barrel-error: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cBłąd:
+      magazyn wiertła jest niedostępny!"
+    bore-reached-y0: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &eWiertło osiągnęło wysokość 0, czeka na opróżnienie magazynu!
+    bore-error: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF> &cWystąpił
+      błąd z wiertłem. Skontaktuj się z administratorem.
+    bore-completed-returned: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &fTwoje wiertło zakończyło pracę i zostało ci zwrócone!
+    bore-in-protected-region: <GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ >>></GRADIENT:#0024FF>
+      &cNie możesz umieścić wiertła w cudzym regionie!
+    help-header: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &f— Pomoc"
+    help-command-line: "&7→ &e/abores %command% &f— %description%"
+    help-give: "przypisuje graczowi głowę wiertła"
+    help-cancel: "anuluje wiertła (Twojego lub innej osoby z uprawnieniami)"
+    help-set: "instaluje wiertła w Twojej lokalizacji"
+    help-reload: "przeładowuje konfigurację wtyczki"
+    help-list: "pokazuje listę aktywnych wierteł"
+    help-update: "pobiera wersję wtyczki do instalacji po restarcie"
+    help-help: "pokazuje tę pomoc"
+    help-no-permission: "&cNie masz uprawnień do wyświetlania pomocy"
+    update-available: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fNowa wersja &a%new_version% &fjest już dostępna! Twoja wersja: &c%current_version%&f. Pobierz: &bhttps://www.spigotmc.org/resources/%resource_id%/"
+    update-up-to-date: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fWtyczka została zaktualizowana do najnowszej wersji! (&a%current_version%&f)"
+    update-check-failed: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fNie udało się sprawdzić dostępności aktualizacji, błąd: %error%"
+    update-disabled: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fAktualizacje wtyczek są wyłączone."
+    update-notify-join: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fNowa wersja &a%new_version% &dostępna! &bhttps://www.spigotmc.org/resources/%resource_id%/"
+    update-usage: "&cUżycie: /abores update [version]"
+    update-versions-loading: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fŁadowanie wersji; spróbuj ponownie za chwilę."
+    update-versions-list: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fDostępne wersje: &a%versions%"
+    update-version-not-found: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &cTa wersja nie jest dostępna."
+    update-download-started: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &fPobieranie wersji &a%version%&f..."
+    update-download-success: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &aWersja %version% została przygotowana. Uruchom ponownie serwer, aby zastosować aktualizację."
+    update-download-failed: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &cNie można pobrać lub sprawdzić wersji %version%. Obecny plik nie został zmieniony."
+    update-in-progress: "<GRADIENT:#084CFB>ʙᴏʀɪɴɢ ꜱʏꜱᴛᴇᴍ</GRADIENT:#0024FF> &cPobieranie aktualizacji jest już w toku."
+enabled-messages:
+  no-permission: true
+  command-player-only: true
+  command-usage: true
+  give-usage: true
+  give-bore-not-found: true
+  give-failed-create-head: true
+  give-inventory-full: true
+  give-success: true
+  cancel-usage: true
+  cancel-bore-not-found: true
+  cancel-not-owner: true
+  cancel-success: true
+  cancel-all-success: true
+  cancel-all-none: true
+  reload-usage: true
+  reload-success: true
+  reload-error: true
+  set-usage: true
+  set-bore-not-found: true
+  set-failed-create-head: true
+  set-success: true
+  list-usage: true
+  list-header: true
+  list-entry: true
+  list-none: true
+  list-footer: true
+  invalid-subcommand: true
+  not-bore-owner: true
+  gui-error: true
+  no-slot-for-cancel: true
+  cancel-digging-success: true
+  config-unavailable: true
+  cannot-place-item: true
+  cannot-break-bore: true
+  cannot-break-markup: true
+  cannot-break-barrel: true
+  cannot-wear-bore-head: true
+  bore-started: true
+  bore-already-running: true
+  bore-already-exists: true
+  bore-no-space: true
+  bore-in-air: true
+  bore-overlap: true
+  bore-placed: true
+  bore-finished: true
+  barrel-full: true
+  barrel-empty: true
+  barrel-error: false
+  bore-reached-y0: true
+  bore-error: false
+  bore-completed-returned: true

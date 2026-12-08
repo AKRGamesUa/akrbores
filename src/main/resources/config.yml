@@ -1,0 +1,65 @@
+#    _    _          ____
+#   / \  | | ___ __ | __ )  ___  _ __ ___  ___
+#  / _ \ | |/ / '__||  _ \ / _ \| '__/ _ \/ __|
+# / ___ \|   <| |   | |_) | (_) | | |  __/\__ \
+#/_/   \_\_|\_\_|   |____/ \___/|_|  \___||___/
+#
+#       AkrBores - simple minecraft bores plugin
+#              © Akr Plugins 2025 - 2026
+#
+update-checker:
+  enabled: true #Enable or disable checking for updates.
+  notify-admins-on-join: true #Enable or disable update notifications for administrators. (Right: akrbores.admin)
+bores:
+  bore1: #Bore id - /abores give <BoreID> <Count>
+    bore-block: FURNACE #A central bore block
+    markup-block: COBBLESTONE #Blocks that will be used to mark the borehole
+    dig-speed: 2 #Bore speed (Blocks per second, no more than 32)
+    center-particle: FLAME #Central particles when the drill is working
+    stand-particle: SMOKE_NORMAL #Particles around the drill bit
+    particle-density: 10 #Particle density
+    particle-count: 8  #The number of threads that appear in the borax. (Do not use large numbers to avoid performance degradation)
+    particle-speed: 0.1 #Particle animation speed
+    head-texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDdhYmIzMjU2MTI5MDliMmU3MGQzMmFhZWY2NmMxNWE3OWJlZWUzNDZiNWI3NWE4ODE4OTc3NzMzY2NkZWM5MCJ9fX0=" #URL of the head texture that will be used when the drill is inactive. (Site with heads:https://minecraft-heads.com/)
+    bore-drill-texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDdhYmIzMjU2MTI5MDliMmU3MGQzMmFhZWY2NmMxNWE3OWJlZWUzNDZiNWI3NWE4ODE4OTc3NzMzY2NkZWM5MCJ9fX0=" #The drill head texture URL when the drill is in active mode.
+    stand-height-offset: -0.5 #Drill bit height
+    progress-text: "&eProgress: %progress-present%%" #Drill progress in percentage. You can set a gradient: <GRADIENT:#2685BF>Your text</GRADIENT:#26BF63>
+    blocks-text: "&bBlocks: %blocks-destroyed%/%region-blocks%" #Drilling progress in number of blocks
+    progress-hologram-y-offset: 1.5 #Change the height of the progress hologram in percentage
+    blocks-hologram-y-offset: 1.0 #Change the height of the progress hologram in blocks
+    barrel-size: 27 #Change the barrel size (Supported values: 9, 18, 27, 36, 45, 54)
+    barrel-title: "&aDrill Storage" #Barrel title text (Support gradient)
+    dig-area-x: 8 #The size of the area processed by the drill in the x coordinate
+    dig-area-y: 8 #The size of the area processed by the drill in the y coordinate
+    dig-area-z: 8 #The size of the area processed by the drill in the z coordinate
+    markup-size-x: 8 #Drill marking size in x coordinate
+    markup-size-z: 8 #Drill marking size in z coordinate
+    max-dig-y: 5 #Maximum height up to which the drill will continue to work (Useful when using versions 1.17+)
+    break-sound: "BLOCK_STONE_BREAK" #The sound that will be used when breaking blocks with a drill (Sounds for the drill can be found here: https://helpch.at/docs/ Depending on the version of the game on the server.)
+    head-display-name: "&bDrill | 1 Level" #The name of the item that will be displayed in the inventory
+    head-lore: #Description of the item
+      - "&fCreates a drill 16 by 16 blocks!"
+    break-bedrock: false #Enable or disable the ability to break a bedrock
+    break-barrier: false #Enable or disable the ability to break a barrier
+    break-command-block: false # Enable or disable the ability to break a commnd block
+    gui-title: "Drill Menu" #Text that will be displayed in the GUI interface of the drill
+    gui-size: 36 #Drill interface size
+    gui-items: #Starting item settings in the GUI drill
+      0: #The slot in which the item will be placed in the interface (the number can be from 0 to 54.)
+        material: GREEN_WOOL #Item to be used in the drill menu
+        display-name: "&aStart Dig" #The name of the item that will be displayed when hovering in the menu
+        lore: #Description of the object in the interface
+          - "&fClick to start drilling"
+        action: "start-dig" #The type of action the item will perform in the menu. (Action types: start-dig, none, cancel-digging)
+      1:
+        material: RED_WOOL
+        display-name: "&cCancel drilling"
+        lore:
+          - "&fClick to cancel drilling"
+        action: "cancel-digging"
+      2:
+        material: BLACK_STAINED_GLASS_PANE
+        display-name: "&6Decorative item"
+        lore:
+          - "&fThis is decoration item"
+        action: "none"
