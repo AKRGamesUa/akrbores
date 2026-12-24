@@ -1,16 +1,5 @@
 package ua.akrgames.akrbores;
 
-import ua.akrgames.akrbores.bore.BoreManager;
-import ua.akrgames.akrbores.command.BoreCommand;
-import ua.akrgames.akrbores.command.BoreTabCompleter;
-import ua.akrgames.akrbores.config.ConfigManager;
-import ua.akrgames.akrbores.progress.ProgressManager;
-import ua.akrgames.akrbores.listener.BoreListener;
-import ua.akrgames.akrbores.listener.ExplosionProtectionHandler;
-import ua.akrgames.akrbores.storage.StorageManager;
-import ua.akrgames.akrbores.update.PluginUpdater;
-import ua.akrgames.akrbores.update.Updatechecker;
-
 import org.bukkit.Location;
 import org.bukkit.plugin.java.JavaPlugin;
 import org.bukkit.entity.Player;
@@ -23,47 +12,20 @@ public class Akrbores extends JavaPlugin {
     private BoreManager boreManager;
     private StorageManager storageManager;
     private PluginUpdater pluginUpdater;
-    private BoreListener boreListener;
-    private Metrics metrics;
-    private ProgressManager progressManager;
-    private ua.akrgames.akrbores.debug.DebugManager debugManager;
-    private Updatechecker updateChecker;
-    private ua.akrgames.akrbores.crafting.CraftingManager craftingManager;
-
-    public void reloadCrafting() {
-        if (craftingManager != null) craftingManager.reload();
-    }
-
-    public void reloadDebug() {
-        if (debugManager != null) debugManager.reload();
-    }
-
-    private String debugSnapshot() {
-        return "[INFO] loaded-bore-configs=" + (configManager == null ? "not initialized" : configManager.getBoreConfigs().size()) + "\n"
-                + (boreManager == null ? "[WARN] Bore manager not initialized\n" : boreManager.debugStatus())
-                + (storageManager == null ? "[WARN] Storage not initialized\n" : storageManager.debugStatus())
-                + (progressManager == null ? "[WARN] Progress not initialized\n" : progressManager.debugStatus())
-                + (configManager == null ? "" : configManager.debugStatus())
-                + (craftingManager == null ? "" : craftingManager.debugStatus())
-                + (boreListener == null ? "" : boreListener.debugStatus())
-                + (updateChecker == null ? "[INFO] Spigot update checker disabled\n" : updateChecker.debugStatus())
-                + (pluginUpdater == null ? "[WARN] Updater not initialized\n" : pluginUpdater.debugStatus());
-    }
 
     @Override
     public void onEnable() {
         try {
             // Save default config.yml if it doesn't exist
             saveDefaultConfig();
-            debugManager = new ua.akrgames.akrbores.debug.DebugManager(this, this::debugSnapshot);
-            debugManager.reload();
 
             // Initialize bStats Metrics
             int pluginId = 26733;
-            metrics = new Metrics(this, pluginId);
+            Metrics metrics = new Metrics(this, pluginId);
 
             // Initialize ConfigManager
             configManager = new ConfigManager(this);
+            configManager.reloadConfig();
 
             // Initialize BoreManager
             boreManager = new BoreManager(this, configManager, null);
@@ -73,16 +35,9 @@ public class Akrbores extends JavaPlugin {
 
             // Update BoreManager with StorageManager
             boreManager.setStorageManager(storageManager);
-            craftingManager = new ua.akrgames.akrbores.crafting.CraftingManager(this, boreManager, configManager);
-            getServer().getPluginManager().registerEvents(craftingManager, this);
-            craftingManager.reload();
-            boreManager.getLagProtection().reload();
-            progressManager = new ProgressManager(this, boreManager, configManager);
-            getServer().getPluginManager().registerEvents(progressManager, this);
 
             // Register Listener
-            boreListener = new BoreListener(this, boreManager);
-            getServer().getPluginManager().registerEvents(boreListener, this);
+            new BoreListener(this, boreManager);
 
             // Register Explosion Protector
             getServer().getPluginManager().registerEvents(
@@ -93,12 +48,12 @@ public class Akrbores extends JavaPlugin {
             // Register Command
             pluginUpdater = new PluginUpdater(this, configManager);
             pluginUpdater.refreshVersions();
-            getCommand("abores").setExecutor(new BoreCommand(this, configManager, boreManager, pluginUpdater, progressManager));
+            getCommand("abores").setExecutor(new BoreCommand(this, configManager, boreManager, pluginUpdater));
             getCommand("abores").setTabCompleter(new BoreTabCompleter(configManager, boreManager, pluginUpdater));
 
             // Update checker
             if (configManager.isUpdateCheckerEnabled()) {
-                updateChecker = new Updatechecker(
+                Updatechecker updateChecker = new Updatechecker(
                         this, configManager,
                         configManager.isUpdateCheckerNotifyAdminsOnJoin());
                 if (configManager.isUpdateCheckerNotifyAdminsOnJoin()) {
@@ -113,36 +68,23 @@ public class Akrbores extends JavaPlugin {
             printBanner();
 
         } catch (Exception e) {
-            getLogger().log(java.util.logging.Level.SEVERE, "Failed to enable AkrBores plugin", e);
+            getLogger().severe("Failed to enable AkrBores plugin: " + e.getMessage());
+            e.printStackTrace();
             getServer().getPluginManager().disablePlugin(this);
         }
     }
 
     @Override
     public void onDisable() {
-        try {
-            stopServices();
-        } finally {
-            try {
-                if (storageManager != null) storageManager.cleanup();
-            } finally {
-                if (debugManager != null) debugManager.close();
-            }
-        }
-    }
-
-    private void stopServices() {
-        if (craftingManager != null) craftingManager.cleanup();
-        getServer().getScheduler().cancelTasks(this);
-        if (progressManager != null) progressManager.cleanup();
-        if (metrics != null) metrics.shutdown();
-        if (boreListener != null) boreListener.cleanup();
         if (boreManager != null) {
             for (Location loc : new ArrayList<>(boreManager.boreLocations.keySet())) {
                 Player player = getServer().getPlayer(boreManager.boreLocations.get(loc));
                 boreManager.cancelBoreWithReturn(loc, player);
             }
             boreManager.cleanup();
+        }
+        if (storageManager != null) {
+            storageManager.cleanup();
         }
     }
 
@@ -278,6 +220,5 @@ public class Akrbores extends JavaPlugin {
         Class<?> componentLoggerClass = Class.forName(
                 "net.kyori.adventure.text.logger.slf4j.ComponentLogger", true, classLoader);
         componentLoggerClass.getMethod(level, componentClass).invoke(componentLogger, component);
-        if (debugManager != null) debugManager.log("[" + level + "] " + message);
     }
 }
