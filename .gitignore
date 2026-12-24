@@ -1,0 +1,39 @@
+# Maven build output
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# IntelliJ IDEA local project files
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Java compiler and crash output
+*.class
+hs_err_pid*
+replay_pid*
+
+# Local logs and plugin diagnostics
+*.log
+logs/
+debug_mode/
+
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Temporary and operating system files
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
